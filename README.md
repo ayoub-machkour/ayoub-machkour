@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Terminal boot log: PostgreSQL and Redis, Fastify API with real-time sync, React web app, Expo Android app, 1200 tests passed, then whoami prints Ayoub Machkour, software engineer, full stack from database to device"/>
+<img src="./assets/hero-v2.svg" width="100%" alt="Terminal boot log: PostgreSQL and Redis, Fastify API with real-time sync, React web app, Expo Android app, 1200 tests passed, then whoami prints Ayoub Machkour, software engineer, full stack from database to device"/>
 
 <a href="https://github.com/ayoub-machkour">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2600&amp;pause=1000&amp;color=22C55E&amp;background=0D111700&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=%24+full+stack%3A+TypeScript%2C+Node.js%2C+React%2C+PostgreSQL;%24+mobile%3A+React+Native%2C+Expo+and+Kotlin;%24+offline-first+apps+used+every+day+in+the+field;%24+1%2C200+automated+tests+on+my+flagship+project;%24+ship+it%2C+test+it%2C+never+fake+it" alt="Typing: full stack TypeScript, Node.js, React, PostgreSQL; mobile React Native, Expo and Kotlin; offline-first apps used every day; 1,200 automated tests on my flagship project; ship it, test it, never fake it"/>
@@ -20,7 +20,7 @@
 <tr>
 <td width="56%" valign="top">
 
-<img src="./assets/neofetch.svg" width="100%" alt="neofetch: ayoub@machkour. OS: Software Engineer, Bac+5. Host: INP ENIB Brest and Polytech Agadir. Kernel: TypeScript and Node.js. Uptime: about 2 years shipping to production. Packages: 23 public repos. Shell: Git, CI, tests, step by step. DE: React, React Native, Angular. WM: Docker Compose and GitHub Actions. Mobile: Expo, Kotlin, offline-first. Locale: French, English (TOEIC 840), Arabic, Tamazight. Focus: products people use every day."/>
+<img src="./assets/neofetch-v2.svg" width="100%" alt="neofetch: ayoub@machkour. OS: Software Engineer, Bac+5. Host: INP ENIB Brest and Polytech Agadir. Kernel: TypeScript and Node.js. Uptime: about 2 years shipping to production. Packages: 23 public repos. Shell: Git, CI, tests, step by step. DE: React, React Native, Angular. WM: Docker Compose and GitHub Actions. Mobile: Expo, Kotlin, offline-first. Locale: French, English (TOEIC 840), Arabic, Tamazight. Focus: products people use every day."/>
 
 </td>
 <td width="44%" valign="top">
@@ -54,10 +54,10 @@ Engineering degree (Bac+5) in software engineering, Agadir, plus an engineering 
 
 ## `$ cat /proc/stack`
 
-From the database to the phone in the user's pocket, I build and ship every layer myself.
+Most profiles say full stack and stop at the API. Mine goes all the way to the phone in your pocket.
 
 <div align="center">
-<img src="./assets/stack.svg" width="100%" alt="Four layer stack. Mobile: React Native, Expo, Kotlin, offline SQLite (Cura, AgriSaqi, AgriCompte, Tally). Web: React, Vite, Angular, Tailwind, BabylonJS (Cura, 3Sets, Virtual Museum). API: Node, Fastify, Express, Flask, Socket.io, JWT (Cura, 3Sets, CordagePro). Data and shipping: PostgreSQL, Redis, Supabase, Docker, CI/CD (1,200 tests on Cura)."/>
+<img src="./assets/stack-v2.svg" width="100%" alt="Four layer stack. Mobile: React Native, Expo, Kotlin, offline SQLite (Cura, AgriSaqi, AgriCompte, Tally). Web: React, Vite, Angular, Tailwind, BabylonJS (Cura, 3Sets, Virtual Museum). API: Node, Fastify, Express, Flask, Socket.io, JWT (Cura, 3Sets, CordagePro). Data and shipping: PostgreSQL, Redis, Supabase, Docker, CI/CD (1,200 tests on Cura)."/>
 </div>
 
 ## `$ ls /usr/bin`
@@ -82,34 +82,36 @@ From the database to the phone in the user's pocket, I build and ship every laye
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## `$ cura --architecture`
+## `$ ./agent --explain`
 
-My flagship project: medical practice software with a web app for the clinic team and a mobile app for patients, kept in sync in real time.
+My current side project: a **100% local job-application agent**. A small LLM reads job offers and fills forms, but it is **never allowed to invent a fact**, and **a human always presses send**.
 
 ```mermaid
 %%{init: {'theme':'base', 'themeVariables': { 'background':'#0d1117', 'primaryColor':'#161b22', 'primaryTextColor':'#c9d1d9', 'primaryBorderColor':'#22c55e', 'lineColor':'#22c55e', 'secondaryColor':'#0d1117', 'tertiaryColor':'#0d1117', 'clusterBkg':'#0d1117', 'clusterBorder':'#30363d', 'edgeLabelBackground':'#0d1117', 'fontFamily':'ui-monospace, monospace' }}}%%
 flowchart LR
-    subgraph CLIENTS["clients"]
-        W["clinic web app<br/>React + Vite<br/>doctor · secretary · locum · intern"]
-        M["patient app<br/>Expo / React Native<br/>French · Darija"]
+    subgraph COLLECT["collect"]
+        A["IMAP job alerts"]
+        B["ATS portals"]
     end
-    subgraph SERVER["Docker + Nginx"]
-        API["Fastify API<br/>TypeScript"]
-        RT(("Socket.io<br/>live sync"))
-        PG[("PostgreSQL<br/>44 migrations")]
-        R[("Redis")]
+    subgraph THINK["local LLM · Ollama"]
+        D{{"qwen2.5<br/>JSON constrained by schema"}}
+        E["score computed in code"]
     end
-    W --> API
-    M --> API
-    API --> PG
-    API --> R
-    API --> RT
-    RT -. "instant updates" .-> W
-    RT -. "instant updates" .-> M
-    QA{{"1,200 tests · 9 E2E journeys<br/>0 double bookings in 200 concurrent requests"}} -.-> API
+    subgraph BUILD["build, never invent"]
+        F["CV + letter assembled<br/>from verified blocks"]
+        G{"fact check vs<br/>cv_master.json"}
+    end
+    A --> C[("SQLite")]
+    B --> C
+    C --> D --> E --> F --> G
+    G -- "fails" --> F
+    G -- "passes" --> H["Chrome extension<br/>fills the form"]
+    H --> I(["I review and press send"])
 
-    classDef proof fill:#22c55e,stroke:#4ade80,color:#0d1117,font-weight:bold
-    class QA proof
+    classDef human fill:#22c55e,stroke:#4ade80,color:#0d1117,font-weight:bold
+    classDef guard fill:#0d1117,stroke:#4ade80,color:#4ade80,stroke-dasharray: 4 3
+    class I human
+    class G guard
 ```
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
