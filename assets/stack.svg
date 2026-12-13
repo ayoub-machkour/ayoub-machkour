@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Four layer stack: L0 silicon (C, STM32, CAN), L1 services (Node, PostgreSQL), L2 interface (React, React Native, Kotlin), L3 intelligence (local LLM agents)">
-  <title>Full stack, from registers to React</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Four layer stack: data and shipping (PostgreSQL, Redis, Docker, CI), API (Node, Fastify), web (React, Angular), mobile (React Native, Kotlin)">
+  <title>Full stack, from database to device</title>
   <defs>
     <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
       <feGaussianBlur stdDeviation="2.2" result="b"/>
@@ -20,7 +20,7 @@
   </defs>
   <rect x="1" y="1" width="898" height="328" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace">
-  <text x="28" y="32" fill="#8b949e" font-size="13"><tspan fill="#22c55e">$</tspan> cat /proc/stack <tspan fill="#30363d"># one engineer, every layer</tspan></text>
+  <text x="28" y="32" fill="#8b949e" font-size="13"><tspan fill="#22c55e">$</tspan> cat /proc/stack <tspan fill="#30363d"># from database to device</tspan></text>
   <line x1="46" y1="80.0" x2="46" y2="278.0" stroke="#30363d" stroke-width="2" stroke-dasharray="3 4"/>
   <g>
     <rect x="72" y="52" width="804" height="56" rx="8" fill="#161b22" stroke="#30363d">
@@ -30,9 +30,9 @@
       <animate attributeName="fill" values="#0d1117;#0d1117;#22c55e;#0d1117;#0d1117" keyTimes="0;0.68;0.74;0.90;1" dur="6.0s" repeatCount="indefinite"/>
     </circle>
     <text x="92" y="76" fill="#22c55e" font-weight="800" font-size="15" filter="url(#glow)">L3</text>
-    <text x="126" y="76" fill="#c9d1d9" font-weight="700" font-size="14" letter-spacing="2">INTELLIGENCE</text>
-    <text x="92" y="96" fill="#8b949e" font-size="12.5">local LLM agents · Ollama · schema-constrained JSON</text>
-    <text x="860" y="86" text-anchor="end" fill="#4ade80" font-size="12.5">job-application agent</text>
+    <text x="126" y="76" fill="#c9d1d9" font-weight="700" font-size="14" letter-spacing="2">MOBILE</text>
+    <text x="92" y="96" fill="#8b949e" font-size="12.5">React Native · Expo · Kotlin / Compose · offline SQLite</text>
+    <text x="860" y="86" text-anchor="end" fill="#4ade80" font-size="12.5">Cura · AgriSaqi · AgriCompte · Tally</text>
   </g>
   <g>
     <rect x="72" y="118" width="804" height="56" rx="8" fill="#161b22" stroke="#30363d">
@@ -42,9 +42,9 @@
       <animate attributeName="fill" values="#0d1117;#0d1117;#22c55e;#0d1117;#0d1117" keyTimes="0;0.48;0.54;0.70;1" dur="6.0s" repeatCount="indefinite"/>
     </circle>
     <text x="92" y="142" fill="#22c55e" font-weight="800" font-size="15" filter="url(#glow)">L2</text>
-    <text x="126" y="142" fill="#c9d1d9" font-weight="700" font-size="14" letter-spacing="2">INTERFACE</text>
-    <text x="92" y="162" fill="#8b949e" font-size="12.5">React · Angular · React Native · Kotlin / Compose · Qt</text>
-    <text x="860" y="152" text-anchor="end" fill="#4ade80" font-size="12.5">Cura · Tally · EscapeCall</text>
+    <text x="126" y="142" fill="#c9d1d9" font-weight="700" font-size="14" letter-spacing="2">WEB</text>
+    <text x="92" y="162" fill="#8b949e" font-size="12.5">React · Vite · Angular · Tailwind · BabylonJS</text>
+    <text x="860" y="152" text-anchor="end" fill="#4ade80" font-size="12.5">Cura · 3Sets · Virtual Museum</text>
   </g>
   <g>
     <rect x="72" y="184" width="804" height="56" rx="8" fill="#161b22" stroke="#30363d">
@@ -54,9 +54,9 @@
       <animate attributeName="fill" values="#0d1117;#0d1117;#22c55e;#0d1117;#0d1117" keyTimes="0;0.28;0.34;0.50;1" dur="6.0s" repeatCount="indefinite"/>
     </circle>
     <text x="92" y="208" fill="#22c55e" font-weight="800" font-size="15" filter="url(#glow)">L1</text>
-    <text x="126" y="208" fill="#c9d1d9" font-weight="700" font-size="14" letter-spacing="2">SERVICES</text>
-    <text x="92" y="228" fill="#8b949e" font-size="12.5">Node · Fastify · Express · Flask · PostgreSQL · Redis</text>
-    <text x="860" y="218" text-anchor="end" fill="#4ade80" font-size="12.5">3Sets · CordagePro</text>
+    <text x="126" y="208" fill="#c9d1d9" font-weight="700" font-size="14" letter-spacing="2">API</text>
+    <text x="92" y="228" fill="#8b949e" font-size="12.5">Node · Fastify · Express · Flask · Socket.io · JWT</text>
+    <text x="860" y="218" text-anchor="end" fill="#4ade80" font-size="12.5">Cura · 3Sets · CordagePro</text>
   </g>
   <g>
     <rect x="72" y="250" width="804" height="56" rx="8" fill="#161b22" stroke="#30363d">
@@ -66,9 +66,9 @@
       <animate attributeName="fill" values="#0d1117;#0d1117;#22c55e;#0d1117;#0d1117" keyTimes="0;0.08;0.14;0.30;1" dur="6.0s" repeatCount="indefinite"/>
     </circle>
     <text x="92" y="274" fill="#22c55e" font-weight="800" font-size="15" filter="url(#glow)">L0</text>
-    <text x="126" y="274" fill="#c9d1d9" font-weight="700" font-size="14" letter-spacing="2">SILICON</text>
-    <text x="92" y="294" fill="#8b949e" font-size="12.5">C on Cortex-M33 · STM32F446 · CAN bus · FOC control</text>
-    <text x="860" y="284" text-anchor="end" fill="#4ade80" font-size="12.5">LPC55S69_OS · Projet-Moteur</text>
+    <text x="126" y="274" fill="#c9d1d9" font-weight="700" font-size="14" letter-spacing="2">DATA &amp; SHIP</text>
+    <text x="92" y="294" fill="#8b949e" font-size="12.5">PostgreSQL · Redis · Supabase · Docker · CI/CD</text>
+    <text x="860" y="284" text-anchor="end" fill="#4ade80" font-size="12.5">1,200 tests on Cura</text>
   </g>
   <circle cx="46" r="4" fill="#4ade80" filter="url(#glow)">
     <animate attributeName="cy" values="278.0;278.0;80.0;80.0" keyTimes="0;0.08;0.68;1" dur="6.0s" repeatCount="indefinite"/>
